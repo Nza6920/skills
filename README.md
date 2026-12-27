@@ -39,8 +39,15 @@ Copy or link `skills/<name>` into a skills directory discoverable by your Agent.
 
 Ask for a running design decision log or invoke the skill explicitly.
 
+Track consequential choices about product behavior, visual design and
+interaction, APIs, data models, architecture, error handling, performance,
+and edge cases. Skip routine steps and decisions already settled by
+requirements or project conventions.
+
 ```text
 $design-decision-log Build a settings page with a blue Save button. Summarize the design choices I left open at the end.
+
+$design-decision-log Implement the order list API. Log any choices left open about pagination, empty results, and caching.
 ```
 
 ### Query skills
