@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Decision Log"
+  short_description: "Track design choices, alternatives, and reasons"
+  default_prompt: "Use $design-decision-log while implementing my request to track taste and design choices I left open, then summarize each choice, the alternatives you actually considered, and why you chose it."
